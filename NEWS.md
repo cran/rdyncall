@@ -1,3 +1,14 @@
+# rdyncall 0.10.3
+
+- Allow `dynport_load_into()` to reuse a caller-owned library handle and expose
+  generated wrapper signatures for ABI introspection (#77).
+
+- Contain errors, interrupts and marshalling failures throughout native callback
+  invocation, including nested callbacks and warnings promoted to errors (#75).
+- Record callback failure diagnostics instead of signalling warnings from foreign
+  frames. Failed callbacks return an allocation-free zero value; applications
+  remain responsible for requesting an orderly stop from their foreign library (#75).
+
 # rdyncall 0.10.2
 
 - Make `dynunload()` idempotent after explicit unloads so finalizers do not

@@ -1,5 +1,5 @@
 Package: rdyncall
-Version: 0.10.2
+Version: 0.10.3
 Title: Improved Foreign Function Interface and Dynamic Bindings to C
         Libraries
 Authors@R: c(
@@ -22,14 +22,14 @@ URL: https://github.com/hongyuanjia/rdyncall, https://dyncall.org
 BugReports: https://github.com/hongyuanjia/rdyncall/issues
 Suggests: Rtinycc, tinytest
 Config/Needs/website: r-lib/asciicast
-RoxygenNote: 7.3.3
 Encoding: UTF-8
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: yes
-Packaged: 2026-07-18 05:00:00 UTC; hongyuanjia
+Packaged: 2026-12-11 00:06:32 UTC; hongyuanjia
 Author: Daniel Adler [aut, cph],
   Hongyuan Jia [aut, cre, cph],
   Tassilo Philipp [ctb, cph],
   Olivier Chafik [ctb, cph]
 Maintainer: Hongyuan Jia <hongyuanjia@cqust.edu.cn>
 Repository: CRAN
-Date/Publication: 2026-07-18 22:40:02 UTC
+Date/Publication: 2026-12-11 00:40:02 UTC
